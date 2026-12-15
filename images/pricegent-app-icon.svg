@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Pricegent app icon</title>
+  <desc id="description">An open book with connected learning nodes on a midnight navy background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17243d"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#dcecff"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#background)"/>
+  <circle cx="512" cy="482" r="270" fill="#38bdf8" opacity=".14" filter="url(#glow)"/>
+  <path d="M512 367c-83-72-181-90-284-52v329c103-38 201-20 284 52 83-72 181-90 284-52V315c-103-38-201-20-284 52Z" fill="url(#page)"/>
+  <path d="M512 367v329" fill="none" stroke="url(#spine)" stroke-linecap="round" stroke-width="24"/>
+  <path d="M276 393c68-19 126-12 181 16M276 451c68-19 126-12 181 16M276 509c68-19 126-12 181 16M748 393c-68-19-126-12-181 16M748 451c-68-19-126-12-181 16M748 509c-68-19-126-12-181 16" fill="none" stroke="#64748b" stroke-linecap="round" stroke-width="13" opacity=".58"/>
+  <path d="M512 272v64m-74-28 45 45m103-45-45 45" fill="none" stroke="url(#spine)" stroke-linecap="round" stroke-width="18"/>
+  <circle cx="512" cy="255" r="34" fill="#38bdf8"/>
+  <circle cx="428" cy="295" r="22" fill="#a78bfa"/>
+  <circle cx="596" cy="295" r="22" fill="#a78bfa"/>
+  <circle cx="512" cy="255" r="11" fill="#f8fafc"/>
+  <path d="M325 754h374" fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-width="12" opacity=".72"/>
+</svg>

@@ -617,60 +617,26 @@ svg {
 
 .visual-pricegent {
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(167, 139, 250, 0.12), transparent 55%),
-    #111827;
+    radial-gradient(ellipse at 50% 45%, rgba(56, 189, 248, 0.11), transparent 58%),
+    #0b1020;
 }
 
-.knowledge-links {
-  position: absolute;
-  width: 62%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--color-violet), var(--color-blue), transparent);
-  transform: rotate(-21deg);
+.pricegent-app-icon {
+  width: min(48%, 230px);
+  height: auto;
+  border-radius: 22%;
+  box-shadow: 0 18px 52px rgba(0, 0, 0, 0.34), 0 0 34px rgba(56, 189, 248, 0.12);
 }
 
-.knowledge-links::before,
-.knowledge-links::after {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 1px;
-  height: 74px;
-  background: rgba(167, 139, 250, 0.75);
-  content: "";
+.cyber-lab-visual {
+  aspect-ratio: 12 / 7;
+  background-color: #0b1020;
 }
 
-.knowledge-links::after {
-  top: auto;
-  bottom: 0;
-  left: 72%;
-  height: 56px;
-  background: rgba(56, 189, 248, 0.8);
-}
-
-.knowledge-nodes {
-  position: relative;
-  display: grid;
-  width: min(78%, 390px);
-  grid-template-columns: 1fr 1fr;
-  gap: 2.4rem 3.6rem;
-}
-
-.knowledge-nodes span {
-  display: grid;
-  min-height: 42px;
-  place-items: center;
-  border: 1px solid rgba(167, 139, 250, 0.55);
-  background: #111827;
-  color: #ddd2ff;
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-}
-
-.knowledge-nodes span:nth-child(2),
-.knowledge-nodes span:nth-child(3) {
-  border-color: rgba(56, 189, 248, 0.55);
-  color: #b7e9ff;
+.cyber-lab-visual img {
+  width: 100%;
+  max-height: none;
+  object-fit: cover;
 }
 
 .visual-security {
