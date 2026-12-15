@@ -573,6 +573,30 @@ svg {
   text-align: center;
 }
 
+.archive-bot-visual {
+  min-height: 270px;
+  aspect-ratio: 5 / 4;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(167, 139, 250, 0.16), transparent 58%),
+    #0b1020;
+}
+
+.archive-bot-visual figcaption {
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 570;
+}
+
+.message-archive-icon {
+  width: min(58%, 210px);
+  height: auto;
+  border-radius: 22%;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.34), 0 0 30px rgba(167, 139, 250, 0.14);
+}
+
 .visual-fields {
   background:
     linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
