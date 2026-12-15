@@ -731,6 +731,12 @@ svg {
   font-weight: 550;
 }
 
+.project-policy-link {
+  color: var(--color-blue);
+  font-weight: 570;
+  text-underline-offset: 0.2em;
+}
+
 .project-details {
   border-top: 1px solid var(--color-line);
 }
